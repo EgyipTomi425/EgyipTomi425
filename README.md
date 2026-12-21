@@ -31,8 +31,8 @@ ePIC experiment, and a study of its 60 → 13-channel readout. The team's tasks 
 
 - ⚡ **2–15 µs per shower**: the momentum and angle networks on one H200 after the inference optimisation (25–123 µs
   per pair for the two-shower segmentation) · [models-particle `v4_2026_12`](https://github.com/EgyipTomi425/models-particle/releases/tag/v4_2026_12)
-- 🎯 **21.4 % → 4.3 %**: shower-energy error of two proton showers sharing a tower, old 3D network → x–y network
-  · [models-particle `v2_2026_12`](https://github.com/EgyipTomi425/models-particle/releases/tag/v2_2026_12)
+- 🎯 **21.4 % → 4.3 %**: shower-energy error of two proton showers sharing a tower, old 3D network → x–y network on the
+  13-channel hw#1 readout (15,000 test pairs) · [models-particle `v2_2026_12`](https://github.com/EgyipTomi425/models-particle/releases/tag/v2_2026_12)
 - 📐 **76–97 % of the network's gain**: analytic shower-shape formulas, with 6–38× fewer parameters than the network
   · [shape-form-particle](https://github.com/EgyipTomi425/shape-form-particle)
 - 🌲 **~12 ns per shower**: boosted trees on one H200 (up to 84.6 M rows/s), bit-identical to XGBoost's GPU predictor
