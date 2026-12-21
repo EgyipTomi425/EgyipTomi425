@@ -26,7 +26,7 @@ readout. It is team work, tracked in [particle](https://github.com/EgyipTomi425/
 Reconstruction for the EIC"*, given by N. Novitzky (ORNL).
 
 <p align="center">
-  <a href="https://github.com/EgyipTomi425/particle/tree/master/articles/01_ePIC_LFHCal_AI_Reconstruction/2026/AI4EIC_2026"><img alt="AI4EIC 2026 article page" src="https://img.shields.io/badge/AI4EIC_2026-article_page-0b5394"></a>
+  <a href="https://github.com/EgyipTomi425/particle/tree/db3f1a4a8d09a93e4f1e4ea9907af1d1cf75dc99/articles/01_ePIC_LFHCal_AI_Reconstruction/2026/AI4EIC_2026"><img alt="AI4EIC 2026 article page" src="https://img.shields.io/badge/AI4EIC_2026-article_page-0b5394"></a>
   <a href="https://github.com/EgyipTomi425/models-particle/releases/download/v4_2026_12/AI4EIC_2026_talk_recording_2026-12-16.mp4"><img alt="talk recording (MP4, 19 min)" src="https://img.shields.io/badge/talk-recording_%28MP4,_19_min%29-c0392b"></a>
   <a href="https://github.com/EgyipTomi425/models-particle/releases/download/v4_2026_12/CalorimeterAIDukeNovitzky_v6.pptx"><img alt="slides (PPTX)" src="https://img.shields.io/badge/slides-PPTX-d35400"></a>
 </p>
@@ -73,14 +73,14 @@ pipeline behind every number.
 ## 🧰 Projects
 
 **Research software**
-- [models-particle](https://github.com/EgyipTomi425/models-particle) [![release](https://img.shields.io/github/v/release/EgyipTomi425/models-particle?label=&color=2e7d32)](https://github.com/EgyipTomi425/models-particle/releases/latest)
+- [models-particle](https://github.com/EgyipTomi425/models-particle) [![v4_2026_12](https://img.shields.io/badge/v4__2026__12-2e7d32)](https://github.com/EgyipTomi425/models-particle/releases/tag/v4_2026_12)
   – calorimeter networks: two-shower segmentation, momentum and incidence angle, Grad-CAM/Shap-CAM explanations, the
   60 → 13-channel readout study
-- [shape-form-particle](https://github.com/EgyipTomi425/shape-form-particle) [![release](https://img.shields.io/github/v/release/EgyipTomi425/shape-form-particle?label=&color=2e7d32)](https://github.com/EgyipTomi425/shape-form-particle/releases/latest)
+- [shape-form-particle](https://github.com/EgyipTomi425/shape-form-particle) [![v2_2026_12](https://img.shields.io/badge/v2__2026__12-2e7d32)](https://github.com/EgyipTomi425/shape-form-particle/releases/tag/v2_2026_12)
   – analytic 3D shower-shape formulas (electron, muon, pion, proton), fitted directly to the simulation
-- [Echter_XGBoost](https://github.com/EgyipTomi425/Echter_XGBoost) [![release](https://img.shields.io/github/v/release/EgyipTomi425/Echter_XGBoost?label=&color=2e7d32)](https://github.com/EgyipTomi425/Echter_XGBoost/releases/latest)
+- [Echter_XGBoost](https://github.com/EgyipTomi425/Echter_XGBoost) [![v1_2026_11](https://img.shields.io/badge/v1__2026__11-2e7d32)](https://github.com/EgyipTomi425/Echter_XGBoost/releases/tag/v1_2026_11)
   – CUDA XGBoost regression inference with C++20 modules and cuDF
-- [geant4](https://github.com/EgyipTomi425/geant4) [![release](https://img.shields.io/github/v/release/EgyipTomi425/geant4?label=&color=2e7d32)](https://github.com/EgyipTomi425/geant4/releases/latest)
+- [geant4](https://github.com/EgyipTomi425/geant4) [![v1_2026_11](https://img.shields.io/badge/v1__2026__11-2e7d32)](https://github.com/EgyipTomi425/geant4/releases/tag/v1_2026_11)
   – reproducible EIC Geant4 simulation runner in a portable Apptainer image
 
 **C++ and GPU**
